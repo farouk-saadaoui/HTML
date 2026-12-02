@@ -1,0 +1,29 @@
+ body {
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+section {
+    background-color: #88c1d0;
+    height: 200px; /* Hauteur arbitraire pour visualiser les blocs */
+    width: 100%;   /* 1 bloc par ligne sur mobile */
+}
+@media screen and (min-width: 768px) and (max-width: 1599px) 
+{
+    section 
+    { 
+    /* 50% de la largeur moins la moitié de l'espace (gap) de 20px */    
+    width: calc(50% - 10px);
+    }
+}
+
+@media screen and (min-width: 1600px) 
+{
+    section 
+    {
+        /* 25% de la largeur moins les 3 espaces de 20px répartis sur 4 blocs */
+        width: calc(25% - 15px);
+    }
+}

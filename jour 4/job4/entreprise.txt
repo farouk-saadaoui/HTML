@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloomPetals - Entreprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="entreprise.html">Entreprise</a>
+    <a href="realisations.html">Réalisations</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="conteneur">
+    <h1>Notre Équipe</h1>
+    <p class="intro">
+      Notre équipe de fleuristes passionnés met tout son savoir-faire au service de vos envies pour créer des ambiances uniques et naturelles.
+    </p>
+
+    <div class="equipe">
+      <div class="membre">
+        <img src="images/equipe1.jpg" alt="Claire">
+        <h2>Claire</h2>
+        <p>Fondatrice et fleuriste principale.</p>
+      </div>
+      <div class="membre">
+        <img src="images/equipe2.jpg" alt="Lucas">
+        <h2>Lucas</h2>
+        <p>Spécialiste décoration d'événements.</p>
+      </div>
+      <div class="membre">
+        <img src="images/equipe3.jpg" alt="Emma">
+        <h2>Emma</h2>
+        <p>Créatrice de bouquets et animatrice d'ateliers.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

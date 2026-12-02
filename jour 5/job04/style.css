@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+header {
+    margin-bottom: 20px;
+}
+
+section {
+    background-color: #88c1d0;
+    height: 200px; /* Hauteur arbitraire pour visualiser les blocs */
+    width: 100%;   /* 1 bloc par ligne sur mobile */
+}
+
+
+#burger, label {
+    display: none;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+section {
+    background-color: #88c1d0;
+    height: 200px; /* Hauteur arbitraire pour visualiser les blocs */
+    width: 100%;   /* 1 bloc par ligne sur mobile */
+}
+@media screen and (max-width: 767px) {
+    label {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    ul {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    #burger:checked ~ ul {
+        display: flex;
+    }
+}
+@media screen and (min-width: 768px) and (max-width: 1599px) 
+{
+    section 
+    { 
+    /* 50% de la largeur moins la moitié de l'espace (gap) de 20px */    
+    width: calc(50% - 10px);
+    }
+}
+
+@media screen and (min-width: 1600px) 
+{
+    section 
+    {
+        /* 25% de la largeur moins les 3 espaces de 20px répartis sur 4 blocs */
+        width: calc(25% - 15px);
+    }
+}
